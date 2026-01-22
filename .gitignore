@@ -1,0 +1,15 @@
+/target/
+**/*.rs.bk
+.env*
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
